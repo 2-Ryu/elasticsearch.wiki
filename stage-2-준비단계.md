@@ -11,6 +11,10 @@ Eclipse의 경우 환경 설정 -> Java -> 설치된 JRE로 이동하여 VM 인�
 
 gradle 설치 방법 : http://typez.blog.me/221021406941
 
+![noname01](https://user-images.githubusercontent.com/28823619/29596796-b828da98-87f9-11e7-843e-c07b222551b9.png)
+
+![noname01](https://user-images.githubusercontent.com/28823619/29596856-0b074c0e-87fa-11e7-8419-d92d950c24bd.png)
+
 2. 컴파일/실행 테스트
 
 3. Git 개발 환경 구성
