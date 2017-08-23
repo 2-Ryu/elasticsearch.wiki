@@ -32,7 +32,7 @@ The `from` search parameter cannot really be used in scrolled searches. This
 commit adds a check for this case to the SearchRequest#validate() method so we
 can reported it as an error rather than silently ignoring it.
 
-페이지 단위의 검색에서 "from"이라는 용어는 사용되지 않는다. 따라서, 사용자가 from을 입력하면 
+페이지 단위의 검색에서 "from검색변수" 는 사용되지 않는다. 따라서, scroll단위 검색에서 from변수가 발생하면 
 exception을 throw한다.
 
 
