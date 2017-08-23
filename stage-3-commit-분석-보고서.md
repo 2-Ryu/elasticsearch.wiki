@@ -38,16 +38,16 @@ can reported it as an error rather than silently ignoring it.
 exception을 throw한다.
 
 
-116 116                validationException =  
-117 117                    addValidationError("disabling [track_total_hits] is not allowed in a scroll context", validationException);  
-118 118            }  
- 119   +        if (source != null && source.from() > 0 &&  scroll() != null) {  
- 120   +            validationException =  
- 121   +                addValidationError("using [from] is not allowed in a scroll context", validationException);  
- 122   +        }  
-119 123            return validationException;  
-120 124        }  
-121 125      
+               validationException =  
+             addValidationError("disabling [track_total_hits] is not allowed in a scroll context", validationException);  
+           }  
+  +        if (source != null && source.from() > 0 &&  scroll() != null) {  
+  +            validationException =  
+  +                addValidationError("using [from] is not allowed in a scroll context", validationException);  
+  +        }  
+           return validationException;  
+        }  
+      
 
 
 
