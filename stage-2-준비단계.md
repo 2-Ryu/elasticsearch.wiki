@@ -1,4 +1,5 @@
 1. 개발환경
+
 Elasticsearch를 빌드 시스템으로 사용하므로 **Gradle**이 설치되어 있는지 확인하십시오. Gradle은 성공적으로 빌드하려면 버전 3.3 이상이어야합니다.
 **Eclipse **및 IntelliJ IDE에서 개발을 지원합니다. Eclipse의 경우 우리가 지원하는 최소 버전은 Eclipse Oxygen (버전 4.7)입니다. 
  
