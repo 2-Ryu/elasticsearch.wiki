@@ -40,7 +40,7 @@ exception을 throw한다.
 
                validationException =  
              addValidationError("disabling [track_total_hits] is not allowed in a scroll context", validationException);  
-             }  
+             }
   +        if (source != null && source.from() > 0 &&  scroll() != null) {  
   +            validationException =  
   +             addValidationError("using [from] is not allowed in a scroll context", validationException);  
