@@ -12,7 +12,7 @@ JDK에 있는 javadoc 툴이 익명의 class와 매개변수의 조합에 문제
 이 commit은 단순히 사설 내부 class들에 몇 개의 익명의 class에 적용되는 것이다.
 = > **class의 변수 충돌 문제**
 
-![noname01](https://user-images.githubusercontent.com/28823619/29606720-12145822-882a-11e7-9cfd-75059dfc54d6.png)
+![noname01](https://user-images.githubusercontent.com/28823619/29606854-6f4cb5d4-882a-11e7-911e-8212e03bbbe4.jpg)
 
 
 2.
