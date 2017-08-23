@@ -1,4 +1,4 @@
-Add workaround for Javadoc generation issues on JDK 9 b181 
+1. Add workaround for Javadoc generation issues on JDK 9 b181 
 
 (ywelsch committed **8 hours ago**)
 
