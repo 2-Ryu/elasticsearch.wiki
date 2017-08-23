@@ -8,6 +8,8 @@ Elasticsearch 코드베이스는 Java assert를 많이 사용하며 테스트 �
  
 Eclipse의 경우 환경 설정 -> Java -> 설치된 JRE로 이동하여 VM 인수에 -ea를 추가하십시오.
 
+gradle 설치 방법 : http://typez.blog.me/221021406941
+
 2. 컴파일/실행 테스트
 
 3. Git 개발 환경 구성
