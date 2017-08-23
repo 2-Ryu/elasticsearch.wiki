@@ -20,3 +20,8 @@ JAVA_TOOL_OPTIONS, JAVA_OPTS가 설정되어 있는지, ES_PATH_CONF가 설정�
 이런 변수가 정의되어 있고 따옴표가 포함되어 있으면 현재 매커니즘이 바운드 된다.
 
 그래서 우리는 변수가 정의되어 있는지를 확인하기 보다 안전한 메커니즘을 사용해야 한다.
+
+=> if not "%JAVA_TOOL_OPTIONS%" == "" 이 구문을,
+if defined JAVA_TOOL_OPTIONS 변경
+,
++setlocal enableextensions 을 중간에 추가
