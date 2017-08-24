@@ -11,7 +11,7 @@ https://github.com/elastic/elasticsearch/blob/927111c91dac5e3cef868eead3cfe8fd40
 
 탄성적인 색인 맵핑은 일반 문자열 필드에 대한 정의와 중첩된 태그 필드에 대한 정의가 있는 동적 템플릿이다.
 
- "dynamic_templates": [
+  "dynamic_templates": [
     {
       "tags": {
         "mapping": {
