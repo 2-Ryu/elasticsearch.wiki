@@ -14,11 +14,10 @@ https://github.com/elastic/elasticsearch/issues/23551
 "translations": {
       "properties": {
         "fr": {
-
-
-  "fields": {
+-----
+"fields": {
                 "raw_lowercase": {
-"type": "string",
+                  "type": "string",
                   "analyzer": "raw_lowercase"
                 }
               },
@@ -30,7 +29,7 @@ https://github.com/elastic/elasticsearch/issues/23551
                 "name": {
                   "type": "string"
                 },
-                "weight": {
+  
 
 
 이 문제는 특정한 언어를 포함되지 않은 필드가 있는 문서를 쿼리할 때 일어난다.
