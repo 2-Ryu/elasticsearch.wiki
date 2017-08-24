@@ -3,6 +3,8 @@ Missing mapping for nested dynamic field results in error "failed to find nested
 
 https://github.com/elastic/elasticsearch/issues/23551
 
+https://github.com/elastic/elasticsearch/blob/927111c91dac5e3cef868eead3cfe8fd4075bee5/core/src/main/java/org/elasticsearch/index/query/NestedQueryBuilder.java
+
 엘라스틱에는 항목이 있고 그 항목들에는 번역이 있을 수 있다.
 번역에는 이름, 티저, 태그의 필드가 있을 수 있다.
 우리는 동적인 언어의 목록을 가지고 있으니, 우리는 번역되는 필드도 동적으로 해야한다.
